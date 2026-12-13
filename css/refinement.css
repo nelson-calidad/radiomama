@@ -1,0 +1,84 @@
+/* Comfortable reading, generous controls, and a warm radio-inspired palette. */
+:root{--bg:#171e1c;--panel:#202a26;--raised:#2c3832;--line:#435048;--text:#f7f4eb;--muted:#bfc9c1;--accent:#e8d7ae;--on:#183c30;--dock:#1b2420}
+body.light{--bg:#f6f3ec;--panel:#fffdf8;--raised:#eeeae0;--line:#dcdcd0;--text:#253c32;--muted:#5e6b62;--accent:#254f3e;--on:#fffdf4;--dock:#f6f3ec}
+body{font-size:16px;line-height:1.5;background-image:radial-gradient(ellipse at 50% 0, #bba77712, transparent 60%)}
+header,main{max-width:760px;padding-inline:24px}
+header{height:94px}
+.brand strong{font-size:23px;letter-spacing:-1px}
+.brand img{border-radius:50%;width:42px;height:42px}
+.outline{background:var(--panel);font-size:15px;min-height:48px}
+.icon{min-width:48px;min-height:48px}
+.welcome{margin:12px 0 26px}
+.eyebrow{font-size:11px!important;letter-spacing:2.2px;font-weight:750;margin:0 0 8px!important;color:var(--muted)}
+.welcome h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,6vw,42px);font-weight:400;letter-spacing:-1.3px;line-height:1.16;margin:0 0 10px}
+.welcome>p:last-child{margin:0;color:var(--muted);font-size:16px}
+.hero{background:radial-gradient(ellipse at 10% 0,#47685370,transparent 65%),linear-gradient(140deg,#244b3b,#18392e);color:#fffaf0;border:1px solid #41604e;border-radius:28px;padding:16px 24px 22px;box-shadow:0 16px 32px #173a2814}
+.hero-top{gap:12px}
+.live-status{color:#e0e9df;font-size:11px;letter-spacing:1.2px;text-align:left}
+.live-status:before{background:#c4cfc0;flex-shrink:0;width:7px;height:7px}
+.hero-fav{display:flex;gap:6px;border:1px solid #ffffff30;border-radius:99px;padding:0 13px;color:#f4eddd;font-size:14px;white-space:nowrap}
+.hero-fav[aria-pressed=true]{color:#f2d9a0;background:#ffffff12}
+.hero .player-caption{color:#c2cfbf;font-size:10px;letter-spacing:2.2px;margin:20px 0 12px}
+.dial{width:104px;height:104px;margin:0 auto 16px;border-color:#daceaa35;background:repeating-radial-gradient(circle,transparent 0 10px,#daceaa20 11px 12px)}
+.dial-inner{width:70px;height:70px;background:#284b3b;border-color:#daceaa40;color:#ead9b4}
+.dial svg{width:53px;height:53px}
+.hero h1{font-size:clamp(26px,5vw,34px);letter-spacing:-1px;line-height:1.2}
+.hero p{color:#d5dfd0;font-size:15px;margin-bottom:20px}
+.hero .primary{background:#efdfb9;color:#203d2f;min-height:58px;width:min(100%,300px);font-size:18px;font-weight:750;box-shadow:0 4px 12px #0002}
+.hero .player-help{color:#e0e6da;font-size:14px;max-width:390px;margin:14px auto 0;min-height:42px;display:flex;justify-content:center;align-items:center}
+.hero button:focus-visible{outline-color:#fff3c9}
+button:disabled{opacity:.55;cursor:wait}
+.quick{gap:12px;margin:20px 0 28px}
+.quick button{min-height:94px;border-radius:18px;background:var(--panel);padding:12px 5px;gap:2px;box-shadow:0 3px 8px #173a2804}
+.quick button:first-child{border-color:#a69d7a}
+.quick-mark{font-size:24px;color:var(--text)}
+.quick small{font-size:14px;font-weight:600;color:var(--text)}
+.section-title{margin-bottom:0}
+.section-title h2{font-size:23px;letter-spacing:-.7px}
+.text-button{font-size:15px;color:var(--text);font-weight:650;min-height:48px}
+.section-hint{font-size:14px;color:var(--muted);margin:0 0 18px}
+.station-list{display:grid;gap:10px}
+.station{border:1px solid var(--line);border-radius:18px;background:var(--panel);gap:12px;min-height:90px;padding:13px}
+.station.active{border-color:#a49b78;box-shadow:inset 3px 0 #aa9562}
+.station-logo{width:50px;height:50px;flex-basis:50px;background:var(--raised);font-size:14px;border-radius:14px;color:var(--text)}
+.station-name{gap:4px;min-height:50px}
+.station-name strong{font-size:17px;white-space:normal;line-height:1.25}
+.station-name small{font-size:13px;white-space:normal;line-height:1.4}
+.fav{min-width:48px;min-height:48px;font-size:27px}
+.station-play,.play-circle{width:50px;height:50px;min-width:50px;min-height:50px;font-size:18px;background:var(--accent);color:var(--on);border:0}
+.catalog{padding-bottom:calc(194px + env(safe-area-inset-bottom))}
+.search{border-radius:16px;margin-top:18px}
+.search input{height:56px;font-size:17px}
+.city-filter{font-size:15px;align-items:flex-start;margin:18px 0}
+.city-filter select{font-size:15px;min-height:48px}
+#filters button{min-height:48px;font-size:15px}
+.dock{padding:10px 20px env(safe-area-inset-bottom);box-shadow:0 -8px 32px #162a2010}
+.player,.bottom-nav{max-width:712px}
+.player{border-radius:18px;padding:10px 12px;gap:12px}
+.mini-text strong{font-size:16px}
+.mini-text small{font-size:13px}
+#sleep{display:flex;flex-direction:column;gap:0;font-size:22px;padding:0 8px}
+#sleep span{font-size:11px;white-space:nowrap;line-height:1.2}
+.bottom-nav{margin-top:6px}
+.bottom-nav button{font-size:13px;padding:8px 20px;gap:3px;min-height:60px;border-radius:12px}
+.bottom-nav button[aria-current=page]{color:var(--accent);background:var(--raised)}
+.bottom-nav svg{width:23px;height:23px}
+dialog{width:min(92%,400px);padding:26px;border-radius:24px;box-shadow:0 24px 90px #0004}
+dialog h2{font-size:24px;line-height:1.2;letter-spacing:-.5px;margin-bottom:10px}
+dialog p{color:var(--muted);font-size:16px;margin-top:0}
+#timerOptions button{min-height:54px;background:var(--raised);font-size:17px}
+#closeTimer{width:100%}
+@media(hover:hover){.quick button:hover,.station:hover{border-color:var(--muted)}.primary:hover,.station-play:hover,.play-circle:hover{filter:brightness(1.08)}}
+@media(max-width:480px){
+ header,main{padding-inline:18px}header{height:78px}.brand strong{font-size:20px}.brand img{width:34px;height:34px}.brand{gap:8px}.header-actions{gap:2px}.header-actions .outline{padding:6px 10px;font-size:14px}
+ .welcome{margin:10px 0 22px}.welcome h2{font-size:33px}.welcome>p:last-child{font-size:15px}
+ .hero{padding:14px 18px 18px;border-radius:24px}.hero .player-caption{margin-top:16px}.dial{height:86px;width:86px;margin-bottom:12px}.dial-inner{width:62px;height:62px}.hero h1{font-size:28px}.hero p{font-size:14px}.hero .player-help{font-size:13px}.live-status{font-size:10px;letter-spacing:.7px}.hero-fav{font-size:13px;padding:0 10px}
+ .quick{gap:8px;margin-bottom:23px}.quick button{min-height:86px}.quick small{font-size:13px}.section-title h2{font-size:21px}.text-button{font-size:14px}.section-hint{font-size:13px}
+ .station{gap:8px;padding:12px 10px;flex-wrap:wrap}.station>.station-logo{width:42px;height:46px;flex-basis:42px;font-size:12px}.station-name strong{font-size:16px}.station-name small{font-size:12px}.station-name{flex-basis:calc(100% - 60px)}.station>.fav{margin-left:auto}.station>.station-play{width:48px;height:48px;min-width:48px}.station{display:grid;grid-template-columns:42px minmax(0,1fr) 48px;column-gap:10px}.station-name{grid-column:2;grid-row:1 / span 2}.station>.station-logo{grid-column:1;grid-row:1 / span 2}.station>.fav{grid-column:3;grid-row:2;min-height:44px;height:44px}.station>.station-play{grid-column:3;grid-row:1}
+ .dock{padding:8px 12px env(safe-area-inset-bottom)}.player{gap:8px;padding:8px}.player .station-logo{display:none}.mini-text strong{font-size:15px}.mini-text small{font-size:12px}.bottom-nav button{min-height:58px;padding:6px 18px}.city-filter{display:grid;gap:6px}.city-filter select{max-width:100%;width:100%}
+}
+@media(prefers-reduced-motion:reduce){button:active{transform:none}}
+@media(max-width:480px){
+ .hero .player-caption{display:none}.dial{width:64px;height:64px;margin:10px auto 12px}.dial-inner{width:52px;height:52px}.dial svg{width:42px;height:42px}.hero .player-help{min-height:22px;margin-top:12px}.hero h1{font-size:26px}
+ .station{display:flex;flex-wrap:nowrap;gap:6px;min-height:96px}.station-name{flex:1;min-width:0}.station>.station-logo{width:36px;height:42px;flex-basis:36px;font-size:11px}.station>.fav{min-width:44px;width:44px;flex-shrink:0}.station>.station-play{min-width:46px;width:46px;flex-shrink:0}
+}
