@@ -15,3 +15,6 @@ header{height:auto;min-height:80px;padding-block:12px;gap:10px;flex-wrap:wrap}.b
 @media(max-height:480px) and (orientation:landscape){.dock{position:static;margin-top:16px}main{padding-bottom:0}.bottom-nav button{display:flex;align-items:center;justify-content:center;gap:8px}}
 @media(hover:hover){.quick button:hover,.station:hover{border-color:var(--muted)}.primary:hover,.station-play:hover,#miniPlay:hover{filter:brightness(1.08)}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
+
+/* Keep the home screen focused on the radio, without repeated instructions. */
+.hero-top{justify-content:space-between}.hero-fav{margin-left:auto}.home{margin-bottom:22px}.bottom-nav{margin-top:0}.player:not([hidden]) + .bottom-nav{margin-top:6px}
