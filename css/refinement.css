@@ -16,5 +16,5 @@ header{height:auto;min-height:80px;padding-block:12px;gap:10px;flex-wrap:wrap}.b
 @media(hover:hover){.quick button:hover,.station:hover{border-color:var(--muted)}.primary:hover,.station-play:hover,#miniPlay:hover{filter:brightness(1.08)}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
 
-/* Keep the home screen focused on the radio, without repeated instructions. */
-.hero-top{justify-content:space-between}.hero-fav{margin-left:auto}.home{margin-bottom:22px}.bottom-nav{margin-top:0}.player:not([hidden]) + .bottom-nav{margin-top:6px}
+/* Keep the home screen focused on the radio and the bottom dock compact. */
+.hero-top{justify-content:space-between}.hero-fav{margin-left:auto}.home{margin-bottom:22px}.dock{padding:6px 12px calc(6px + env(safe-area-inset-bottom))}.player{padding:6px 10px;gap:8px;border-radius:14px}.mini-text{gap:2px}.mini-text strong{font-size:18px;line-height:1.2;-webkit-line-clamp:1}.mini-text small{font-size:14px;line-height:1.2}#miniPlay{min-height:46px;padding:6px 12px;border-radius:11px;font-size:17px}.bottom-nav{margin-top:0}.bottom-nav button{font-size:16px;min-height:52px;padding:4px 2px;gap:2px}.bottom-nav svg{width:21px;height:21px}.player:not([hidden]) + .bottom-nav{margin-top:6px}@media(min-width:768px){.bottom-nav button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:6px 12px;font-size:17px}}
