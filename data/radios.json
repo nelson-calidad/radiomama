@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "lw8",
+    "name": "LW8 Radio Jujuy",
+    "freq": "AM 630",
+    "city": "San Salvador de Jujuy",
+    "mark": "LW8",
+    "url": "https://radio.arcast.cloud:1280/stream",
+    "query": "LW8"
+  },
+  {
+    "id": "nacional",
+    "name": "Radio Nacional Jujuy",
+    "freq": "AM 790 / FM 94.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "LRA22",
+    "url": "",
+    "query": "LRA 22"
+  },
+  {
+    "id": "quiaca",
+    "name": "Radio Nacional La Quiaca",
+    "freq": "AM 560 / FM 92.5",
+    "city": "La Quiaca",
+    "mark": "LRA16",
+    "url": "",
+    "query": "LRA 16"
+  },
+  {
+    "id": "onda",
+    "name": "Onda Latina",
+    "freq": "AM 1010",
+    "city": "San Salvador de Jujuy",
+    "mark": "OL",
+    "url": "",
+    "query": "Onda Latina"
+  },
+  {
+    "id": "radio2",
+    "name": "Radio 2 Jujuy",
+    "freq": "FM 105.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "R2",
+    "url": "",
+    "query": "Radio 2 Jujuy"
+  },
+  {
+    "id": "tropico",
+    "name": "FM Trópico",
+    "freq": "FM 97.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "97.7",
+    "url": "",
+    "query": "Trópico"
+  },
+  {
+    "id": "unju",
+    "name": "UNJu Radio",
+    "freq": "FM 92.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "UNJu",
+    "url": "",
+    "query": "UNJu"
+  },
+  {
+    "id": "ciudad",
+    "name": "Radio Ciudad",
+    "freq": "FM 88.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "88.1",
+    "url": "",
+    "query": "Radio Ciudad"
+  },
+  {
+    "id": "fiesta",
+    "name": "Radio Fiesta",
+    "freq": "FM 97.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "97.1",
+    "url": "https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8",
+    "query": "Radio Fiesta"
+  },
+  {
+    "id": "jujuyfm",
+    "name": "Jujuy FM",
+    "freq": "FM 101.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "101.7",
+    "url": "https://radios.solumedia.com:6450/stream?",
+    "query": "Jujuy FM"
+  },
+  {
+    "id": "recuerdos",
+    "name": "Radio Recuerdos",
+    "freq": "FM 106.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "106.7",
+    "url": "https://streaming7.locucionar.com:26112/stream",
+    "query": "Radio Recuerdos"
+  },
+  {
+    "id": "stylo",
+    "name": "Radio Stylo",
+    "freq": "FM 98.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "98.5",
+    "url": "",
+    "query": "Radio Stylo"
+  },
+  {
+    "id": "city",
+    "name": "Radio City",
+    "freq": "FM 107.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "CITY",
+    "url": "",
+    "query": "Radio City"
+  },
+  {
+    "id": "provincia",
+    "name": "Radio Provincia",
+    "freq": "FM 107.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "107.9",
+    "url": "",
+    "query": "Radio Provincia"
+  },
+  {
+    "id": "red",
+    "name": "La Red Jujuy",
+    "freq": "FM 93.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "93.3",
+    "url": "",
+    "query": "La Red Jujuy"
+  },
+  {
+    "id": "popular",
+    "name": "Radio Popular",
+    "freq": "FM 102.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "102.5",
+    "url": "",
+    "query": "Radio Popular"
+  },
+  {
+    "id": "mix",
+    "name": "Radio Mix",
+    "freq": "FM 93.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "MIX",
+    "url": "",
+    "query": "Radio Mix"
+  },
+  {
+    "id": "eco",
+    "name": "Radio Eco",
+    "freq": "FM 90.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "ECO",
+    "url": "",
+    "query": "Radio Eco"
+  },
+  {
+    "id": "muni",
+    "name": "Radio Municipal San Pedro",
+    "freq": "FM 97.5",
+    "city": "San Pedro",
+    "mark": "97.5",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "satelite",
+    "name": "Radio Satélite",
+    "freq": "FM 90.7",
+    "city": "San Pedro",
+    "mark": "90.7",
+    "url": "",
+    "query": "Satélite"
+  },
+  {
+    "id": "impacto",
+    "name": "Impacto FM",
+    "freq": "FM 94.3",
+    "city": "San Pedro",
+    "mark": "94.3",
+    "url": "",
+    "query": "Impacto"
+  },
+  {
+    "id": "spjujuy",
+    "name": "Radio Jujuy",
+    "freq": "FM 104.5",
+    "city": "San Pedro",
+    "mark": "104.5",
+    "url": "",
+    "query": "Radio Jujuy"
+  },
+  {
+    "id": "pais",
+    "name": "FM País",
+    "freq": "FM 99.5",
+    "city": "Perico",
+    "mark": "99.5",
+    "url": "",
+    "query": "FM País"
+  },
+  {
+    "id": "exodo",
+    "name": "FM Éxodo",
+    "freq": "FM 104.1",
+    "city": "Perico",
+    "mark": "104.1",
+    "url": "",
+    "query": "Éxodo"
+  },
+  {
+    "id": "estelar",
+    "name": "Radio EstelAR",
+    "freq": "FM 105.7",
+    "city": "Palpalá",
+    "mark": "105.7",
+    "url": "",
+    "query": "EstelAR"
+  },
+  {
+    "id": "ledesma",
+    "name": "FM Ledesma",
+    "freq": "FM 105.1",
+    "city": "Libertador General San Martín",
+    "mark": "105.1",
+    "url": "",
+    "query": "FM Ledesma"
+  },
+  {
+    "id": "humahuaca",
+    "name": "Radio M",
+    "freq": "FM 105.5",
+    "city": "Humahuaca",
+    "mark": "105.5",
+    "url": "",
+    "query": "Radio M"
+  },
+  {
+    "id": "arias",
+    "name": "Radio Arias",
+    "freq": "FM 91.1",
+    "city": "Abra Pampa",
+    "mark": "91.1",
+    "url": "https://cdn.instream.audio/:9095/stream",
+    "query": "Radio Arias"
+  },
+  {
+    "id": "tributo",
+    "name": "FM Tributo",
+    "freq": "FM 102.5",
+    "city": "Tilcara",
+    "mark": "102.5",
+    "url": "",
+    "query": "FM Tributo"
+  },
+  {
+    "id": "frontera",
+    "name": "Radio Frontera",
+    "freq": "FM 97.9",
+    "city": "La Quiaca",
+    "mark": "97.9",
+    "url": "",
+    "query": "Radio Frontera"
+  },
+  {
+    "id": "viltipoco",
+    "name": "FM Viltipoco",
+    "freq": "FM 96.3",
+    "city": "Purmamarca",
+    "mark": "96.3",
+    "url": "",
+    "query": "Viltipoco"
+  },
+  {
+    "id": "carmen",
+    "name": "FM del Carmen",
+    "freq": "FM 105.3",
+    "city": "El Carmen",
+    "mark": "105.3",
+    "url": "",
+    "query": "FM del Carmen"
+  },
+  {
+    "id": "fraile",
+    "name": "Radio Fraile",
+    "freq": "FM 102.9",
+    "city": "Fraile Pintado",
+    "mark": "102.9",
+    "url": "",
+    "query": "Radio Fraile"
+  },
+  {
+    "id": "vida",
+    "name": "Radio Vida",
+    "freq": "FM 105.9",
+    "city": "Yuto",
+    "mark": "105.9",
+    "url": "",
+    "query": "Radio Vida"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-muni-fm-88-5",
+    "name": "Radio Muni",
+    "freq": "FM 88.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "88.5",
+    "url": "",
+    "query": "Radio Muni"
+  },
+  {
+    "id": "san-salvador-de-jujuy-ego-fm-fm-102-7",
+    "name": "EGO FM",
+    "freq": "FM 102.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "102.7",
+    "url": "",
+    "query": "EGO FM"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-conectar-fm-91-5",
+    "name": "FM Conectar",
+    "freq": "FM 91.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "91.5",
+    "url": "",
+    "query": "FM Conectar"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-imagenes-fm-89-1",
+    "name": "FM Imágenes",
+    "freq": "FM 89.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "89.1",
+    "url": "",
+    "query": "FM Imágenes"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-pedro-claure-fm-99-7",
+    "name": "FM Pedro Claure",
+    "freq": "FM 99.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "99.7",
+    "url": "",
+    "query": "FM Pedro Claure"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-santa-maria-fm-104-9",
+    "name": "FM Santa María",
+    "freq": "FM 104.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "104.9",
+    "url": "",
+    "query": "FM Santa María"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-universal-fm-100-9",
+    "name": "FM Universal",
+    "freq": "FM 100.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "100.9",
+    "url": "",
+    "query": "FM Universal"
+  },
+  {
+    "id": "san-salvador-de-jujuy-guemes-fm-fm-106-3",
+    "name": "Güemes FM",
+    "freq": "FM 106.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "106.3",
+    "url": "",
+    "query": "Güemes FM"
+  },
+  {
+    "id": "san-salvador-de-jujuy-integracion-fm-fm-93-7",
+    "name": "Integración FM",
+    "freq": "FM 93.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "93.7",
+    "url": "",
+    "query": "Integración FM"
+  },
+  {
+    "id": "san-salvador-de-jujuy-la-voz-del-cerro-fm-92-1",
+    "name": "La Voz del Cerro",
+    "freq": "FM 92.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "92.1",
+    "url": "",
+    "query": "La Voz del Cerro"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-a-jujuy-fm-98-9",
+    "name": "Radio A Jujuy",
+    "freq": "FM 98.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "98.9",
+    "url": "",
+    "query": "Radio A Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-activa-fm-103-5",
+    "name": "Radio Activa",
+    "freq": "FM 103.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "103.5",
+    "url": "",
+    "query": "Radio Activa"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-america-fm-90-7",
+    "name": "Radio América",
+    "freq": "FM 90.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "90.7",
+    "url": "",
+    "query": "Radio América"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-antena-2-fm-98-1",
+    "name": "Radio Antena 2",
+    "freq": "FM 98.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "98.1",
+    "url": "",
+    "query": "Radio Antena 2"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-chaski-fm-88-7",
+    "name": "Radio Chaski",
+    "freq": "FM 88.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "88.7",
+    "url": "",
+    "query": "Radio Chaski"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-el-camino-fm-100-5",
+    "name": "Radio El Camino",
+    "freq": "FM 100.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "100.5",
+    "url": "",
+    "query": "Radio El Camino"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-manantial-fm-97-3",
+    "name": "Radio Manantial",
+    "freq": "FM 97.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "97.3",
+    "url": "",
+    "query": "Radio Manantial"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-maria-fm-91-3",
+    "name": "Radio María",
+    "freq": "FM 91.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "91.3",
+    "url": "",
+    "query": "Radio María"
+  },
+  {
+    "id": "san-salvador-de-jujuy-bbn-radio-fm-90-9",
+    "name": "BBN Radio",
+    "freq": "FM 90.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "90.9",
+    "url": "",
+    "query": "BBN Radio"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-maxima-fm-99-7",
+    "name": "Radio Máxima",
+    "freq": "FM 99.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "99.7",
+    "url": "",
+    "query": "Radio Máxima"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-power-fm-105-9",
+    "name": "Radio Power",
+    "freq": "FM 105.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "105.9",
+    "url": "",
+    "query": "Radio Power"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-que-buena-fm-94-9",
+    "name": "Radio Que Buena",
+    "freq": "FM 94.9",
+    "city": "San Salvador de Jujuy",
+    "mark": "94.9",
+    "url": "",
+    "query": "Radio Que Buena"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-sonica-fm-95-3",
+    "name": "Radio Sónica",
+    "freq": "FM 95.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "95.3",
+    "url": "",
+    "query": "Radio Sónica"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-yala-fm-105-1",
+    "name": "Radio Yala",
+    "freq": "FM 105.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "105.1",
+    "url": "",
+    "query": "Radio Yala"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radiostar-fm-101-3",
+    "name": "Radiostar",
+    "freq": "FM 101.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "101.3",
+    "url": "",
+    "query": "Radiostar"
+  },
+  {
+    "id": "san-salvador-de-jujuy-rso-fm-91-7",
+    "name": "RSO",
+    "freq": "FM 91.7",
+    "city": "San Salvador de Jujuy",
+    "mark": "91.7",
+    "url": "",
+    "query": "RSO"
+  },
+  {
+    "id": "san-salvador-de-jujuy-transamerica-fm-104-1",
+    "name": "Transamérica",
+    "freq": "FM 104.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "104.1",
+    "url": "",
+    "query": "Transamérica"
+  },
+  {
+    "id": "san-salvador-de-jujuy-trentina-fm-fm-101-1",
+    "name": "Trentina FM",
+    "freq": "FM 101.1",
+    "city": "San Salvador de Jujuy",
+    "mark": "101.1",
+    "url": "",
+    "query": "Trentina FM"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-mitre-jujuy-fm-106-3",
+    "name": "Radio Mitre Jujuy",
+    "freq": "FM 106.3",
+    "city": "San Salvador de Jujuy",
+    "mark": "106.3",
+    "url": "",
+    "query": "Radio Mitre Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-cadena-sol-fm-106-5",
+    "name": "Radio Cadena Sol",
+    "freq": "FM 106.5",
+    "city": "San Salvador de Jujuy",
+    "mark": "106.5",
+    "url": "",
+    "query": "Radio Cadena Sol"
+  },
+  {
+    "id": "san-salvador-de-jujuy-bunker-fm-fm",
+    "name": "Bunker FM",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "BF",
+    "url": "",
+    "query": "Bunker FM"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-encuentro-fm",
+    "name": "FM Encuentro",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "FE",
+    "url": "",
+    "query": "FM Encuentro"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-encuentro-alto-comedero-fm",
+    "name": "FM Encuentro Alto Comedero",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "FEA",
+    "url": "",
+    "query": "FM Encuentro Alto Comedero"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-logos-fm",
+    "name": "FM Logos",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "FL",
+    "url": "",
+    "query": "FM Logos"
+  },
+  {
+    "id": "san-salvador-de-jujuy-fm-sud-america-fm",
+    "name": "FM Sud América",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "FSA",
+    "url": "",
+    "query": "FM Sud América"
+  },
+  {
+    "id": "san-salvador-de-jujuy-la-patriada-jujuy-fm",
+    "name": "La Patriada Jujuy",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "LPJ",
+    "url": "",
+    "query": "La Patriada Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-urbana-fm",
+    "name": "Radio Urbana",
+    "freq": "FM",
+    "city": "San Salvador de Jujuy",
+    "mark": "RU",
+    "url": "",
+    "query": "Radio Urbana"
+  },
+  {
+    "id": "san-salvador-de-jujuy-amateur-radio-online",
+    "name": "Amateur Radio",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "AR",
+    "url": "",
+    "query": "Amateur Radio"
+  },
+  {
+    "id": "san-salvador-de-jujuy-apologia-remix-online",
+    "name": "Apología REMIX",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "AR",
+    "url": "",
+    "query": "Apología REMIX"
+  },
+  {
+    "id": "san-salvador-de-jujuy-bcr-jujuy-online",
+    "name": "BCR Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "BJ",
+    "url": "",
+    "query": "BCR Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-cadena-digital-jujuy-online",
+    "name": "Cadena Digital Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "CDJ",
+    "url": "",
+    "query": "Cadena Digital Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-el-sembrador-online",
+    "name": "El Sembrador",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "ES",
+    "url": "",
+    "query": "El Sembrador"
+  },
+  {
+    "id": "san-salvador-de-jujuy-estacion-40-online",
+    "name": "Estación 40",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "E4",
+    "url": "",
+    "query": "Estación 40"
+  },
+  {
+    "id": "san-salvador-de-jujuy-estacion-latina-online",
+    "name": "Estación Latina",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "EL",
+    "url": "",
+    "query": "Estación Latina"
+  },
+  {
+    "id": "san-salvador-de-jujuy-folclore-jujuy-online",
+    "name": "Folclore Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "FJ",
+    "url": "",
+    "query": "Folclore Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-info-jujuy-online",
+    "name": "INFO JUJUY",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "IJ",
+    "url": "",
+    "query": "INFO JUJUY"
+  },
+  {
+    "id": "san-salvador-de-jujuy-invasion-dj-radio-online",
+    "name": "Invasión DJ Radio",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "IDR",
+    "url": "",
+    "query": "Invasión DJ Radio"
+  },
+  {
+    "id": "san-salvador-de-jujuy-jujuy-dj-club-online",
+    "name": "Jujuy DJ Club",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "JDC",
+    "url": "",
+    "query": "Jujuy DJ Club"
+  },
+  {
+    "id": "san-salvador-de-jujuy-la-voz-de-vci-online",
+    "name": "La Voz de VCI",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "LVD",
+    "url": "",
+    "query": "La Voz de VCI"
+  },
+  {
+    "id": "san-salvador-de-jujuy-master-classics-online",
+    "name": "Master Classics",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "MC",
+    "url": "",
+    "query": "Master Classics"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-anitron-online",
+    "name": "Radio Anitron",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RA",
+    "url": "",
+    "query": "Radio Anitron"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-biz-online",
+    "name": "Radio BIZ",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RB",
+    "url": "",
+    "query": "Radio BIZ"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-cristiana-jujuy-online",
+    "name": "Radio Cristiana Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RCJ",
+    "url": "",
+    "query": "Radio Cristiana Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-disco-jujuy-online",
+    "name": "Radio Disco Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RDJ",
+    "url": "",
+    "query": "Radio Disco Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-esperanza-jujuy-online",
+    "name": "Radio Esperanza Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "REJ",
+    "url": "",
+    "query": "Radio Esperanza Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-fiestera-de-jujuy-online",
+    "name": "Radio Fiestera de Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RFD",
+    "url": "",
+    "query": "Radio Fiestera de Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-la-voz-online",
+    "name": "Radio La Voz",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RLV",
+    "url": "",
+    "query": "Radio La Voz"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-melody-jujuy-online",
+    "name": "Radio Melody Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RMJ",
+    "url": "",
+    "query": "Radio Melody Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-ochentera-de-jujuy-online",
+    "name": "Radio Ochentera de Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "ROD",
+    "url": "",
+    "query": "Radio Ochentera de Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-play-jujuy-online",
+    "name": "Radio Play Jujuy",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RPJ",
+    "url": "",
+    "query": "Radio Play Jujuy"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-sin-antena-online",
+    "name": "Radio Sin Antena",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RSA",
+    "url": "",
+    "query": "Radio Sin Antena"
+  },
+  {
+    "id": "san-salvador-de-jujuy-radio-tripoli-online",
+    "name": "Radio Tripoli",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "RT",
+    "url": "",
+    "query": "Radio Tripoli"
+  },
+  {
+    "id": "san-salvador-de-jujuy-soundtek-radio-station-online",
+    "name": "Soundtek Radio Station",
+    "freq": "Online",
+    "city": "San Salvador de Jujuy",
+    "mark": "SRS",
+    "url": "",
+    "query": "Soundtek Radio Station"
+  },
+  {
+    "id": "san-pedro-apa-radio-fm-91-5",
+    "name": "APA Radio",
+    "freq": "FM 91.5",
+    "city": "San Pedro",
+    "mark": "91.5",
+    "url": "",
+    "query": "APA Radio"
+  },
+  {
+    "id": "san-pedro-ego-fm-fm-106-1",
+    "name": "EGO FM",
+    "freq": "FM 106.1",
+    "city": "San Pedro",
+    "mark": "106.1",
+    "url": "",
+    "query": "EGO FM"
+  },
+  {
+    "id": "san-pedro-fm-aries-fm-89-3",
+    "name": "FM Aries",
+    "freq": "FM 89.3",
+    "city": "San Pedro",
+    "mark": "89.3",
+    "url": "",
+    "query": "FM Aries"
+  },
+  {
+    "id": "san-pedro-fm-evolution-fm-97-1",
+    "name": "FM Evolution",
+    "freq": "FM 97.1",
+    "city": "San Pedro",
+    "mark": "97.1",
+    "url": "",
+    "query": "FM Evolution"
+  },
+  {
+    "id": "san-pedro-fm-nativa-fm-95-1",
+    "name": "FM Nativa",
+    "freq": "FM 95.1",
+    "city": "San Pedro",
+    "mark": "95.1",
+    "url": "",
+    "query": "FM Nativa"
+  },
+  {
+    "id": "san-pedro-la-radio-fm-92-3",
+    "name": "La Radio",
+    "freq": "FM 92.3",
+    "city": "San Pedro",
+    "mark": "92.3",
+    "url": "",
+    "query": "La Radio"
+  },
+  {
+    "id": "san-pedro-radio-maria-fm-89-1",
+    "name": "Radio María",
+    "freq": "FM 89.1",
+    "city": "San Pedro",
+    "mark": "89.1",
+    "url": "",
+    "query": "Radio María"
+  },
+  {
+    "id": "san-pedro-radio-nexo-fm-99-9",
+    "name": "Radio Nexo",
+    "freq": "FM 99.9",
+    "city": "San Pedro",
+    "mark": "99.9",
+    "url": "",
+    "query": "Radio Nexo"
+  },
+  {
+    "id": "san-pedro-la-farola-online",
+    "name": "La Farola",
+    "freq": "Online",
+    "city": "San Pedro",
+    "mark": "LF",
+    "url": "",
+    "query": "La Farola"
+  },
+  {
+    "id": "san-pedro-matias-fm-online",
+    "name": "Matias.FM",
+    "freq": "Online",
+    "city": "San Pedro",
+    "mark": "M",
+    "url": "",
+    "query": "Matias.FM"
+  },
+  {
+    "id": "san-pedro-radio-disco-jujuy-online",
+    "name": "Radio Disco Jujuy",
+    "freq": "Online",
+    "city": "San Pedro",
+    "mark": "RDJ",
+    "url": "",
+    "query": "Radio Disco Jujuy"
+  },
+  {
+    "id": "perico-radio-patria-fm-107-3",
+    "name": "Radio Patria",
+    "freq": "FM 107.3",
+    "city": "Perico",
+    "mark": "107.3",
+    "url": "",
+    "query": "Radio Patria"
+  },
+  {
+    "id": "perico-urbana-perico-fm-103-3",
+    "name": "Urbana Perico",
+    "freq": "FM 103.3",
+    "city": "Perico",
+    "mark": "103.3",
+    "url": "",
+    "query": "Urbana Perico"
+  },
+  {
+    "id": "perico-omega-fm-fm-102-1",
+    "name": "Omega FM",
+    "freq": "FM 102.1",
+    "city": "Perico",
+    "mark": "102.1",
+    "url": "",
+    "query": "Omega FM"
+  },
+  {
+    "id": "perico-radio-cadena-sport-online",
+    "name": "Radio Cadena Sport",
+    "freq": "Online",
+    "city": "Perico",
+    "mark": "RCS",
+    "url": "",
+    "query": "Radio Cadena Sport"
+  },
+  {
+    "id": "perico-radio-fenri-online",
+    "name": "Radio Fenri",
+    "freq": "Online",
+    "city": "Perico",
+    "mark": "RF",
+    "url": "",
+    "query": "Radio Fenri"
+  },
+  {
+    "id": "perico-x92-radio-online",
+    "name": "X92 Radio",
+    "freq": "Online",
+    "city": "Perico",
+    "mark": "XR",
+    "url": "",
+    "query": "X92 Radio"
+  },
+  {
+    "id": "libertador-general-san-martin-bajando-cana-fm-101-5",
+    "name": "Bajando Caña",
+    "freq": "FM 101.5",
+    "city": "Libertador General San Martín",
+    "mark": "101.5",
+    "url": "",
+    "query": "Bajando Caña"
+  },
+  {
+    "id": "libertador-general-san-martin-fm-activa-fm-96-9",
+    "name": "FM Activa",
+    "freq": "FM 96.9",
+    "city": "Libertador General San Martín",
+    "mark": "96.9",
+    "url": "",
+    "query": "FM Activa"
+  },
+  {
+    "id": "libertador-general-san-martin-fm-imagen-fm-92-5",
+    "name": "FM Imagen",
+    "freq": "FM 92.5",
+    "city": "Libertador General San Martín",
+    "mark": "92.5",
+    "url": "",
+    "query": "FM Imagen"
+  },
+  {
+    "id": "libertador-general-san-martin-fm-libertador-fm-88-3",
+    "name": "FM Libertador",
+    "freq": "FM 88.3",
+    "city": "Libertador General San Martín",
+    "mark": "88.3",
+    "url": "",
+    "query": "FM Libertador"
+  },
+  {
+    "id": "libertador-general-san-martin-radio-del-valle-fm-99-1",
+    "name": "Radio del Valle",
+    "freq": "FM 99.1",
+    "city": "Libertador General San Martín",
+    "mark": "99.1",
+    "url": "",
+    "query": "Radio del Valle"
+  },
+  {
+    "id": "libertador-general-san-martin-radio-municipal-fm",
+    "name": "Radio Municipal",
+    "freq": "FM",
+    "city": "Libertador General San Martín",
+    "mark": "RM",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "humahuaca-bbn-radio-fm-91-3",
+    "name": "BBN Radio",
+    "freq": "FM 91.3",
+    "city": "Humahuaca",
+    "mark": "91.3",
+    "url": "",
+    "query": "BBN Radio"
+  },
+  {
+    "id": "humahuaca-life-fm-fm-106-5",
+    "name": "Life FM",
+    "freq": "FM 106.5",
+    "city": "Humahuaca",
+    "mark": "106.5",
+    "url": "",
+    "query": "Life FM"
+  },
+  {
+    "id": "humahuaca-radio-municipal-fm-99-9",
+    "name": "Radio Municipal",
+    "freq": "FM 99.9",
+    "city": "Humahuaca",
+    "mark": "99.9",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "humahuaca-fm-humahuaca-fm",
+    "name": "FM Humahuaca",
+    "freq": "FM",
+    "city": "Humahuaca",
+    "mark": "FH",
+    "url": "",
+    "query": "FM Humahuaca"
+  },
+  {
+    "id": "humahuaca-fm-pasion-iturbe-online",
+    "name": "FM Pasión Iturbe",
+    "freq": "Online",
+    "city": "Humahuaca",
+    "mark": "FPI",
+    "url": "",
+    "query": "FM Pasión Iturbe"
+  },
+  {
+    "id": "humahuaca-omaguaca-warmikuna-online",
+    "name": "Omaguaca WarmiKuna",
+    "freq": "Online",
+    "city": "Humahuaca",
+    "mark": "OW",
+    "url": "",
+    "query": "Omaguaca WarmiKuna"
+  },
+  {
+    "id": "humahuaca-nueva-fm-humahuaca-fm",
+    "name": "Nueva FM Humahuaca",
+    "freq": "FM",
+    "city": "Humahuaca",
+    "mark": "NFH",
+    "url": "",
+    "query": "Nueva FM Humahuaca"
+  },
+  {
+    "id": "la-quiaca-bbn-radio-fm-103-3",
+    "name": "BBN Radio",
+    "freq": "FM 103.3",
+    "city": "La Quiaca",
+    "mark": "103.3",
+    "url": "",
+    "query": "BBN Radio"
+  },
+  {
+    "id": "la-quiaca-radio-uno-online",
+    "name": "Radio Uno",
+    "freq": "Online",
+    "city": "La Quiaca",
+    "mark": "RU",
+    "url": "",
+    "query": "Radio Uno"
+  },
+  {
+    "id": "la-quiaca-radio-municipal-fm",
+    "name": "Radio Municipal",
+    "freq": "FM",
+    "city": "La Quiaca",
+    "mark": "RM",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "abra-pampa-radio-america-fm-97-7",
+    "name": "Radio América",
+    "freq": "FM 97.7",
+    "city": "Abra Pampa",
+    "mark": "97.7",
+    "url": "",
+    "query": "Radio América"
+  },
+  {
+    "id": "abra-pampa-radio-no-chu-online",
+    "name": "Radio ¿No Chu?",
+    "freq": "Online",
+    "city": "Abra Pampa",
+    "mark": "R¿C",
+    "url": "",
+    "query": "Radio ¿No Chu?"
+  },
+  {
+    "id": "tilcara-fm-azul-fm-95-5-95-9",
+    "name": "FM Azul",
+    "freq": "FM 95.5 / 95.9",
+    "city": "Tilcara",
+    "mark": "95.5",
+    "url": "",
+    "query": "FM Azul"
+  },
+  {
+    "id": "tilcara-radio-rin-fm-98-7",
+    "name": "Radio RIN",
+    "freq": "FM 98.7",
+    "city": "Tilcara",
+    "mark": "98.7",
+    "url": "",
+    "query": "Radio RIN"
+  },
+  {
+    "id": "purmamarca-purmamarca-fm-fm",
+    "name": "Purmamarca FM",
+    "freq": "FM",
+    "city": "Purmamarca",
+    "mark": "PF",
+    "url": "",
+    "query": "Purmamarca FM"
+  },
+  {
+    "id": "maimara-fm-candela-fm-99-1",
+    "name": "FM Candela",
+    "freq": "FM 99.1",
+    "city": "Maimará",
+    "mark": "99.1",
+    "url": "",
+    "query": "FM Candela"
+  },
+  {
+    "id": "maimara-la-mega-fm-88-1",
+    "name": "La Mega",
+    "freq": "FM 88.1",
+    "city": "Maimará",
+    "mark": "88.1",
+    "url": "",
+    "query": "La Mega"
+  },
+  {
+    "id": "palma-sola-fm-centinela-fm-103-5-105-1",
+    "name": "FM Centinela",
+    "freq": "FM 103.5 / 105.1",
+    "city": "Palma Sola",
+    "mark": "103.5",
+    "url": "",
+    "query": "FM Centinela"
+  },
+  {
+    "id": "palpala-fm-estacion-fm-87-9",
+    "name": "FM Estación",
+    "freq": "FM 87.9",
+    "city": "Palpalá",
+    "mark": "87.9",
+    "url": "",
+    "query": "FM Estación"
+  },
+  {
+    "id": "yuto-fm-estacion-fm-100-1",
+    "name": "FM Estación",
+    "freq": "FM 100.1",
+    "city": "Yuto",
+    "mark": "100.1",
+    "url": "",
+    "query": "FM Estación"
+  },
+  {
+    "id": "yuto-fm-manaos-fm-103-1",
+    "name": "FM Manaos",
+    "freq": "FM 103.1",
+    "city": "Yuto",
+    "mark": "103.1",
+    "url": "",
+    "query": "FM Manaos"
+  },
+  {
+    "id": "yuto-fm-virgen-del-valle-fm-93-9",
+    "name": "FM Virgen del Valle",
+    "freq": "FM 93.9",
+    "city": "Yuto",
+    "mark": "93.9",
+    "url": "",
+    "query": "FM Virgen del Valle"
+  },
+  {
+    "id": "yuto-radio-millenium-fm-95-5",
+    "name": "Radio Millenium",
+    "freq": "FM 95.5",
+    "city": "Yuto",
+    "mark": "95.5",
+    "url": "",
+    "query": "Radio Millenium"
+  },
+  {
+    "id": "yuto-dj-leo-producciones-online",
+    "name": "DJ Leo Producciones",
+    "freq": "Online",
+    "city": "Yuto",
+    "mark": "DLP",
+    "url": "",
+    "query": "DJ Leo Producciones"
+  },
+  {
+    "id": "fraile-pintado-fm-radio-speed-fm-96-7",
+    "name": "FM Radio Speed",
+    "freq": "FM 96.7",
+    "city": "Fraile Pintado",
+    "mark": "96.7",
+    "url": "",
+    "query": "FM Radio Speed"
+  },
+  {
+    "id": "fraile-pintado-radio-24-de-mayo-fm-92-7",
+    "name": "Radio 24 de Mayo",
+    "freq": "FM 92.7",
+    "city": "Fraile Pintado",
+    "mark": "92.7",
+    "url": "",
+    "query": "Radio 24 de Mayo"
+  },
+  {
+    "id": "santa-clara-fm-santa-clara-fm-106-1",
+    "name": "FM Santa Clara",
+    "freq": "FM 106.1",
+    "city": "Santa Clara",
+    "mark": "106.1",
+    "url": "",
+    "query": "FM Santa Clara"
+  },
+  {
+    "id": "volcan-fm-volcan-fm-96-5",
+    "name": "FM Volcán",
+    "freq": "FM 96.5",
+    "city": "Volcán",
+    "mark": "96.5",
+    "url": "",
+    "query": "FM Volcán"
+  },
+  {
+    "id": "el-carmen-radio-pacifico-fm-90-7",
+    "name": "Radio Pacífico",
+    "freq": "FM 90.7",
+    "city": "El Carmen",
+    "mark": "90.7",
+    "url": "",
+    "query": "Radio Pacífico"
+  },
+  {
+    "id": "el-carmen-radio-show-fm-95-1",
+    "name": "Radio Show",
+    "freq": "FM 95.1",
+    "city": "El Carmen",
+    "mark": "95.1",
+    "url": "",
+    "query": "Radio Show"
+  },
+  {
+    "id": "el-carmen-estacion-premier-online",
+    "name": "Estación Premier",
+    "freq": "Online",
+    "city": "El Carmen",
+    "mark": "EP",
+    "url": "",
+    "query": "Estación Premier"
+  },
+  {
+    "id": "el-carmen-radio-nueva-vision-online",
+    "name": "Radio Nueva Visión",
+    "freq": "Online",
+    "city": "El Carmen",
+    "mark": "RNV",
+    "url": "",
+    "query": "Radio Nueva Visión"
+  },
+  {
+    "id": "monterrico-fer-sports-fm-95-7",
+    "name": "FER Sports",
+    "freq": "FM 95.7",
+    "city": "Monterrico",
+    "mark": "95.7",
+    "url": "",
+    "query": "FER Sports"
+  },
+  {
+    "id": "monterrico-radio-energy-fm-101-1",
+    "name": "Radio Energy",
+    "freq": "FM 101.1",
+    "city": "Monterrico",
+    "mark": "101.1",
+    "url": "",
+    "query": "Radio Energy"
+  },
+  {
+    "id": "la-mendieta-radio-municipal-fm",
+    "name": "Radio Municipal",
+    "freq": "FM",
+    "city": "La Mendieta",
+    "mark": "RM",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "la-mendieta-ritmo-jujuy-radio-online",
+    "name": "Ritmo Jujuy Radio",
+    "freq": "Online",
+    "city": "La Mendieta",
+    "mark": "RJR",
+    "url": "",
+    "query": "Ritmo Jujuy Radio"
+  },
+  {
+    "id": "huacalera-radio-municipal-online",
+    "name": "Radio Municipal",
+    "freq": "Online",
+    "city": "Huacalera",
+    "mark": "RM",
+    "url": "",
+    "query": "Radio Municipal"
+  },
+  {
+    "id": "el-aguilar-radio-galax-online",
+    "name": "Radio Galax",
+    "freq": "Online",
+    "city": "El Aguilar",
+    "mark": "RG",
+    "url": "",
+    "query": "Radio Galax"
+  },
+  {
+    "id": "susques-la-voz-de-olaroz-online",
+    "name": "La Voz de Olaroz",
+    "freq": "Online",
+    "city": "Susques",
+    "mark": "LVD",
+    "url": "",
+    "query": "La Voz de Olaroz"
+  },
+  {
+    "id": "aguas-calientes-radio-america-online",
+    "name": "Radio América",
+    "freq": "Online",
+    "city": "Aguas Calientes",
+    "mark": "RA",
+    "url": "",
+    "query": "Radio América"
+  }
+]
