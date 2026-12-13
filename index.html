@@ -10,9 +10,9 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/style.css?v=9">
-  <link rel="stylesheet" href="css/refinement.css?v=9">
-  <script defer src="js/app.js?v=9"></script>
+  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/refinement.css?v=10">
+  <script defer src="js/app.js?v=10"></script>
 </head>
 <body>
   <header class="app-header">
@@ -30,9 +30,31 @@
   </header>
 
   <main>
+    <section id="homeHero" class="home-hero" aria-label="Radio actual">
+      <div class="hh-top">
+        <span id="homeStatus" class="hh-status" hidden></span>
+        <button id="homeFav" class="hh-fav" aria-label="Agregar a favoritas">♡ Guardar</button>
+      </div>
+      <div class="hh-main">
+        <button id="homeOpen" class="hh-art-btn" aria-label="Abrir reproductor completo">
+          <div id="homeArt" class="hh-art"></div>
+        </button>
+        <div class="hh-info">
+          <h1 id="homeName">LW8 Radio Jujuy</h1>
+          <p id="homeMeta">AM 630 · San Salvador de Jujuy</p>
+        </div>
+      </div>
+      <div class="hh-actions">
+        <button id="homePlay" class="hh-play">▶ Escuchar radio</button>
+        <button id="homeExpand" class="hh-expand" aria-label="Ver opciones de la radio" title="Abrir reproductor">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+        </button>
+      </div>
+    </section>
+
     <section id="catalog" class="catalog">
       <div class="section-head">
-        <h1 id="sectionHeading">Destacadas</h1>
+        <h2 id="sectionHeading">Otras radios</h2>
         <span id="count" class="count-pill" hidden></span>
         <button id="browse" class="link-btn">Ver todas →</button>
       </div>

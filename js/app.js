@@ -51,6 +51,7 @@ let sleepUntil = 0;
 let sleepTick;
 let installPrompt;
 let playerOpen = false;
+let homeHeroVisible = true;
 
 const labels = {
   idle: '',
@@ -141,19 +142,23 @@ function buildArt(s, large) {
 }
 
 function syncMiniPlayer() {
-  $('miniPlayer').hidden = !wanted || playerOpen || !current;
+  $('miniPlayer').hidden = !wanted || playerOpen || !current || (view === 'home' && homeHeroVisible);
 }
 
-function openPlayer() {
+function openPlayer(fromPop) {
   if (!current) return;
   playerOpen = true;
   $('nowPlaying').hidden = false;
   document.body.style.overflow = 'hidden';
+  if (!fromPop && !history.state?.player) {
+    history.pushState({ view, filter, player: true }, '');
+  }
   syncMiniPlayer();
   updateNowPlaying();
 }
 
-function closePlayer() {
+function closePlayer(fromPop) {
+  if (!playerOpen) return;
   playerOpen = false;
   $('nowPlaying').hidden = true;
   document.body.style.overflow = '';
@@ -164,15 +169,16 @@ function visible() {
   if (view === 'home') {
     const ids = [
       ...favorites,
-      'lw8', 'nacional', 'tropico', 'quiaca', 'radio2', 'unju',
-      'onda', 'america-ap', 'city', 'sol', 'frecuencia', 'universidad'
+      'lw8', 'nacional', 'tropico', 'quiaca', 'radio2', 'unju', 'onda'
     ];
-    const picked = [...new Set(ids)].map(id => stations.find(s => s.id === id)).filter(Boolean);
+    const picked = [...new Set(ids)]
+      .map(id => stations.find(s => s.id === id))
+      .filter(s => s && s.id !== current?.id);
     for (const s of stations) {
-      if (picked.length >= 12) break;
-      if (!picked.includes(s)) picked.push(s);
+      if (picked.length >= 6) break;
+      if (s.id !== current?.id && !picked.includes(s)) picked.push(s);
     }
-    return picked.slice(0, 12);
+    return picked.slice(0, 6);
   }
   const q = norm($('search').value);
   const city = $('city').value;
@@ -183,14 +189,18 @@ function visible() {
   );
 }
 
-function go(next) {
-  closePlayer();
+function go(next, fromPop) {
+  const prevView = view;
+  closePlayer(true);
   view = next === 'home' ? 'home' : 'catalog';
   filter = next === 'home' ? 'all' : next;
   limit = 30;
+  homeHeroVisible = view === 'home';
+  $('homeHero').hidden = view !== 'home';
+  $('list').classList.toggle('home-grid', view === 'home');
   $('browse').hidden = view !== 'home';
   $('count').hidden = view === 'home';
-  $('sectionHeading').textContent = view === 'home' ? 'Destacadas' : filter === 'fav' ? 'Favoritas' : 'Radios de Jujuy';
+  $('sectionHeading').textContent = view === 'home' ? 'Otras radios' : filter === 'fav' ? 'Favoritas' : 'Radios de Jujuy';
   $('search').value = '';
   $('city').value = '';
   for (const b of $('filters').querySelectorAll('button')) {
@@ -200,6 +210,11 @@ function go(next) {
     const target = view === 'home' ? 'home' : filter === 'fav' ? 'fav' : 'all';
     if (b.dataset.go === target) b.setAttribute('aria-current', 'page');
     else b.removeAttribute('aria-current');
+  }
+  if (!fromPop) {
+    const nextState = { view, filter, player: false };
+    if (prevView === 'home' && view === 'catalog') history.pushState(nextState, '');
+    else history.replaceState(nextState, '');
   }
   render();
   syncMiniPlayer();
@@ -220,9 +235,24 @@ function updateFavButtons() {
   const saved = favorites.has(current.id);
   $('heroFav').setAttribute('aria-pressed', String(saved));
   $('heroFav').setAttribute('aria-label', saved ? 'Quitar de favoritas' : 'Agregar a favoritas');
+  $('homeFav').textContent = saved ? '♥ Guardada' : '♡ Guardar';
+  $('homeFav').setAttribute('aria-pressed', String(saved));
+  $('homeFav').setAttribute('aria-label', saved ? 'Quitar de favoritas' : 'Agregar a favoritas');
   $('miniFav').textContent = saved ? '♥' : '♡';
   $('miniFav').setAttribute('aria-pressed', String(saved));
   $('miniFav').setAttribute('aria-label', saved ? 'Quitar de favoritas' : 'Agregar a favoritas');
+}
+
+function updateHomeHero() {
+  if (!current) return;
+  $('homeArt').replaceChildren(buildArt(current, false));
+  $('homeName').textContent = current.name;
+  $('homeMeta').textContent = `${current.freq} · ${current.city}`;
+  $('homeStatus').textContent = labels[phase].toUpperCase();
+  $('homeStatus').hidden = !labels[phase];
+  $('homeHero').classList.toggle('playing', phase === 'playing');
+  $('homePlay').textContent = wanted ? (phase === 'loading' ? '■ Cancelar' : '⏸ Detener radio') : '▶ Escuchar radio';
+  $('homePlay').disabled = !current;
 }
 
 function updateNowPlaying() {
@@ -330,6 +360,7 @@ function update(next) {
     $('miniName').textContent = current.name;
     $('miniStatus').textContent = (labels[next] ? labels[next] + ' · ' : '') + current.city;
     $('miniLogo').replaceChildren(buildArt(current, false));
+    updateHomeHero();
     updateNowPlaying();
   }
 
@@ -454,6 +485,7 @@ async function enrichLogos() {
       metaCache = { ts: Date.now(), items };
       store.set('meta-v1', metaCache);
       render();
+      updateHomeHero();
       if (playerOpen) updateNowPlaying();
       return;
     } catch {}
@@ -566,14 +598,32 @@ window.addEventListener('online', () => {
 });
 
 /* UI bindings */
-$('heroPlay').onclick = $('miniPlay').onclick = toggle;
+$('heroPlay').onclick = $('homePlay').onclick = $('miniPlay').onclick = toggle;
 $('npPrev').onclick = () => skip(-1);
 $('npNext').onclick = $('next').onclick = () => skip(1);
-$('npClose').onclick = closePlayer;
-$('miniOpen').onclick = openPlayer;
-$('heroFav').onclick = $('miniFav').onclick = () => toggleFav(current);
+$('npClose').onclick = () => {
+  if (history.state?.player) history.back();
+  else closePlayer(true);
+};
+$('miniOpen').onclick = $('homeOpen').onclick = $('homeExpand').onclick = () => openPlayer(false);
+$('heroFav').onclick = $('homeFav').onclick = $('miniFav').onclick = () => toggleFav(current);
 $('npVol').onclick = () => { $('volWrap').hidden = !$('volWrap').hidden; };
 $('volRange').addEventListener('input', e => { audio.volume = Number(e.target.value); });
+
+window.addEventListener('popstate', e => {
+  if ($('shazamDialog').open) $('shazamDialog').close();
+  if ($('timerDialog').open) $('timerDialog').close();
+  const st = e.state || { view: 'home', filter: 'all', player: false };
+  if (!st.player && playerOpen) {
+    closePlayer(true);
+    return;
+  }
+  if (st.player && !playerOpen) {
+    openPlayer(true);
+    return;
+  }
+  go(st.view === 'home' ? 'home' : (st.filter || 'all'), true);
+});
 
 $('npShare').onclick = async () => {
   if (!current) return;
@@ -601,7 +651,10 @@ $('timerOptions').addEventListener('click', e => {
 });
 
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && playerOpen && !$('shazamDialog').open && !$('timerDialog').open) closePlayer();
+  if (e.key === 'Escape' && playerOpen && !$('shazamDialog').open && !$('timerDialog').open) {
+    if (history.state?.player) history.back();
+    else closePlayer(true);
+  }
 });
 
 $('search').addEventListener('input', () => { limit = 30; render(); });
@@ -661,7 +714,10 @@ window.addEventListener('appinstalled', () => { $('install').hidden = true; });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
 
 /* Init */
+history.replaceState({ view: 'home', filter: 'all', player: false }, '');
+$('list').classList.add('home-grid');
 $('heroPlay').disabled = true;
+$('homePlay').disabled = true;
 $('miniPlay').disabled = true;
 
 fetch('data/radios.json')
@@ -687,3 +743,8 @@ const dock = document.querySelector('.dock');
 const fitDock = () => document.documentElement.style.setProperty('--dock-height', Math.ceil(dock.getBoundingClientRect().height) + 'px');
 new ResizeObserver(fitDock).observe(dock);
 fitDock();
+
+new IntersectionObserver(([entry]) => {
+  homeHeroVisible = entry.isIntersecting;
+  syncMiniPlayer();
+}, { threshold: 0 }).observe($('homeHero'));
