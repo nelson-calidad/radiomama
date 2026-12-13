@@ -1,5 +1,5 @@
-const CACHE='mi-radio-jujuy-v7';
-const SHELL=['./','index.html','css/style.css?v=7','css/refinement.css?v=7','js/app.js?v=7','data/radios.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'];
+const CACHE='mi-radio-jujuy-v8';
+const SHELL=['./','index.html','css/style.css?v=8','css/refinement.css?v=8','js/app.js?v=8','data/radios.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mi-radio-jujuy-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin||r.destination==='audio')return;if(r.mode==='navigate'||SHELL.some(p=>new URL(p,self.registration.scope).href===r.url)){e.respondWith(fetch(r).then(res=>{if(res.ok){const copy=res.clone();e.waitUntil(caches.open(CACHE).then(c=>c.put(r,copy)));}return res;}).catch(()=>caches.match(r).then(v=>v||(r.mode==='navigate'?caches.match('index.html'):Response.error()))));}});
