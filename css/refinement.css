@@ -1,127 +1,17 @@
-/* Comfortable reading, generous controls, and a warm radio-inspired palette. */
-:root{--bg:#171e1c;--panel:#202a26;--raised:#2c3832;--line:#435048;--text:#f7f4eb;--muted:#bfc9c1;--accent:#e8d7ae;--on:#183c30;--dock:#1b2420}
+/* RadioNorma: consistent large-print layout on phones and desktops. */
+:root{--bg:#171e1c;--panel:#202a26;--raised:#2c3832;--line:#435048;--text:#f7f4eb;--muted:#bfc9c1;--accent:#e8d7ae;--on:#183c30;--dock:#1b2420;--dock-height:170px}
 body.light{--bg:#f6f3ec;--panel:#fffdf8;--raised:#eeeae0;--line:#dcdcd0;--text:#253c32;--muted:#5e6b62;--accent:#254f3e;--on:#fffdf4;--dock:#f6f3ec}
-body{font-size:16px;line-height:1.5;background-image:radial-gradient(ellipse at 50% 0, #bba77712, transparent 60%)}
-header,main{max-width:760px;padding-inline:24px}
-header{height:94px}
-.brand strong{font-size:23px;letter-spacing:-1px}
-.brand img{border-radius:50%;width:42px;height:42px}
-.outline{background:var(--panel);font-size:15px;min-height:48px}
-.icon{min-width:48px;min-height:48px}
-.welcome{margin:12px 0 26px}
-.eyebrow{font-size:11px!important;letter-spacing:2.2px;font-weight:750;margin:0 0 8px!important;color:var(--muted)}
-.welcome h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(30px,6vw,42px);font-weight:400;letter-spacing:-1.3px;line-height:1.16;margin:0 0 10px}
-.welcome>p:last-child{margin:0;color:var(--muted);font-size:16px}
-.hero{background:radial-gradient(ellipse at 10% 0,#47685370,transparent 65%),linear-gradient(140deg,#244b3b,#18392e);color:#fffaf0;border:1px solid #41604e;border-radius:28px;padding:16px 24px 22px;box-shadow:0 16px 32px #173a2814}
-.hero-top{gap:12px}
-.live-status{color:#e0e9df;font-size:11px;letter-spacing:1.2px;text-align:left}
-.live-status:before{background:#c4cfc0;flex-shrink:0;width:7px;height:7px}
-.hero-fav{display:flex;gap:6px;border:1px solid #ffffff30;border-radius:99px;padding:0 13px;color:#f4eddd;font-size:14px;white-space:nowrap}
-.hero-fav[aria-pressed=true]{color:#f2d9a0;background:#ffffff12}
-.hero .player-caption{color:#c2cfbf;font-size:10px;letter-spacing:2.2px;margin:20px 0 12px}
-.dial{width:104px;height:104px;margin:0 auto 16px;border-color:#daceaa35;background:repeating-radial-gradient(circle,transparent 0 10px,#daceaa20 11px 12px)}
-.dial-inner{width:70px;height:70px;background:#284b3b;border-color:#daceaa40;color:#ead9b4}
-.dial svg{width:53px;height:53px}
-.hero h1{font-size:clamp(26px,5vw,34px);letter-spacing:-1px;line-height:1.2}
-.hero p{color:#d5dfd0;font-size:15px;margin-bottom:20px}
-.hero .primary{background:#efdfb9;color:#203d2f;min-height:58px;width:min(100%,300px);font-size:18px;font-weight:750;box-shadow:0 4px 12px #0002}
-.hero .player-help{color:#e0e6da;font-size:14px;max-width:390px;margin:14px auto 0;min-height:42px;display:flex;justify-content:center;align-items:center}
-.hero button:focus-visible{outline-color:#fff3c9}
-button:disabled{opacity:.55;cursor:wait}
-.quick{gap:12px;margin:20px 0 28px}
-.quick button{min-height:94px;border-radius:18px;background:var(--panel);padding:12px 5px;gap:2px;box-shadow:0 3px 8px #173a2804}
-.quick button:first-child{border-color:#a69d7a}
-.quick-mark{font-size:24px;color:var(--text)}
-.quick small{font-size:14px;font-weight:600;color:var(--text)}
-.section-title{margin-bottom:0}
-.section-title h2{font-size:23px;letter-spacing:-.7px}
-.text-button{font-size:15px;color:var(--text);font-weight:650;min-height:48px}
-.section-hint{font-size:14px;color:var(--muted);margin:0 0 18px}
-.station-list{display:grid;gap:10px}
-.station{border:1px solid var(--line);border-radius:18px;background:var(--panel);gap:12px;min-height:90px;padding:13px}
-.station.active{border-color:#a49b78;box-shadow:inset 3px 0 #aa9562}
-.station-logo{width:50px;height:50px;flex-basis:50px;background:var(--raised);font-size:14px;border-radius:14px;color:var(--text)}
-.station-name{gap:4px;min-height:50px}
-.station-name strong{font-size:17px;white-space:normal;line-height:1.25}
-.station-name small{font-size:13px;white-space:normal;line-height:1.4}
-.fav{min-width:48px;min-height:48px;font-size:27px}
-.station-play,.play-circle{width:50px;height:50px;min-width:50px;min-height:50px;font-size:18px;background:var(--accent);color:var(--on);border:0}
-.catalog{padding-bottom:calc(194px + env(safe-area-inset-bottom))}
-.search{border-radius:16px;margin-top:18px}
-.search input{height:56px;font-size:17px}
-.city-filter{font-size:15px;align-items:flex-start;margin:18px 0}
-.city-filter select{font-size:15px;min-height:48px}
-#filters button{min-height:48px;font-size:15px}
-.dock{padding:10px 20px env(safe-area-inset-bottom);box-shadow:0 -8px 32px #162a2010}
-.player,.bottom-nav{max-width:712px}
-.player{border-radius:18px;padding:10px 12px;gap:12px}
-.mini-text strong{font-size:16px}
-.mini-text small{font-size:13px}
-#sleep{display:flex;flex-direction:column;gap:0;font-size:22px;padding:0 8px}
-#sleep span{font-size:11px;white-space:nowrap;line-height:1.2}
-.bottom-nav{margin-top:6px}
-.bottom-nav button{font-size:13px;padding:8px 20px;gap:3px;min-height:60px;border-radius:12px}
-.bottom-nav button[aria-current=page]{color:var(--accent);background:var(--raised)}
-.bottom-nav svg{width:23px;height:23px}
-dialog{width:min(92%,400px);padding:26px;border-radius:24px;box-shadow:0 24px 90px #0004}
-dialog h2{font-size:24px;line-height:1.2;letter-spacing:-.5px;margin-bottom:10px}
-dialog p{color:var(--muted);font-size:16px;margin-top:0}
-#timerOptions button{min-height:54px;background:var(--raised);font-size:17px}
-#closeTimer{width:100%}
-@media(hover:hover){.quick button:hover,.station:hover{border-color:var(--muted)}.primary:hover,.station-play:hover,.play-circle:hover{filter:brightness(1.08)}}
-@media(max-width:480px){
- header,main{padding-inline:18px}header{height:78px}.brand strong{font-size:20px}.brand img{width:34px;height:34px}.brand{gap:8px}.header-actions{gap:2px}.header-actions .outline{padding:6px 10px;font-size:14px}
- .welcome{margin:10px 0 22px}.welcome h2{font-size:33px}.welcome>p:last-child{font-size:15px}
- .hero{padding:14px 18px 18px;border-radius:24px}.hero .player-caption{margin-top:16px}.dial{height:86px;width:86px;margin-bottom:12px}.dial-inner{width:62px;height:62px}.hero h1{font-size:28px}.hero p{font-size:14px}.hero .player-help{font-size:13px}.live-status{font-size:10px;letter-spacing:.7px}.hero-fav{font-size:13px;padding:0 10px}
- .quick{gap:8px;margin-bottom:23px}.quick button{min-height:86px}.quick small{font-size:13px}.section-title h2{font-size:21px}.text-button{font-size:14px}.section-hint{font-size:13px}
- .station{gap:8px;padding:12px 10px;flex-wrap:wrap}.station>.station-logo{width:42px;height:46px;flex-basis:42px;font-size:12px}.station-name strong{font-size:16px}.station-name small{font-size:12px}.station-name{flex-basis:calc(100% - 60px)}.station>.fav{margin-left:auto}.station>.station-play{width:48px;height:48px;min-width:48px}.station{display:grid;grid-template-columns:42px minmax(0,1fr) 48px;column-gap:10px}.station-name{grid-column:2;grid-row:1 / span 2}.station>.station-logo{grid-column:1;grid-row:1 / span 2}.station>.fav{grid-column:3;grid-row:2;min-height:44px;height:44px}.station>.station-play{grid-column:3;grid-row:1}
- .dock{padding:8px 12px env(safe-area-inset-bottom)}.player{gap:8px;padding:8px}.player .station-logo{display:none}.mini-text strong{font-size:15px}.mini-text small{font-size:12px}.bottom-nav button{min-height:58px;padding:6px 18px}.city-filter{display:grid;gap:6px}.city-filter select{max-width:100%;width:100%}
-}
+body{font-size:20px;line-height:1.45}header,main{width:100%;max-width:760px;padding-inline:20px}main{padding-bottom:calc(var(--dock-height) + 16px)}
+header{height:auto;min-height:80px;padding-block:12px;gap:10px;flex-wrap:wrap}.brand{gap:8px}.brand strong{font-size:26px;letter-spacing:-.8px}.brand img{display:none}.header-actions{gap:4px}.icon{min-width:48px;min-height:48px}.outline{background:var(--panel);font-size:20px;min-height:54px;border-radius:14px}.header-actions .outline{font-size:18px;padding:8px 12px}
+.welcome{margin:4px 0 18px}.welcome h2{font:400 32px/1.15 Georgia,serif;letter-spacing:-1px;margin:0 0 8px}.welcome>p:last-child{font-size:20px;color:var(--muted);margin:0}.eyebrow,.player-caption,.hero .dial{display:none}
+.hero{background:radial-gradient(ellipse at 10% 0,#47685370,transparent 65%),linear-gradient(140deg,#244b3b,#18392e);color:#fffaf0;border:1px solid #41604e;border-radius:24px;padding:16px 18px 18px;box-shadow:0 8px 24px #173a2810}.hero-top{gap:10px;flex-wrap:wrap;margin-bottom:16px}.live-status{font-size:16px;letter-spacing:0;color:#e0e9df;text-align:left}.live-status:before{background:#c4cfc0;flex-shrink:0;width:7px;height:7px}.hero-fav{display:flex;gap:6px;border:1px solid #ffffff40;border-radius:99px;padding:0 14px;color:#f4eddd;font-size:18px;min-height:50px;white-space:nowrap}.hero-fav[aria-pressed=true]{color:#f2d9a0;background:#ffffff12}.hero h1{font-size:32px;line-height:1.2;letter-spacing:-.8px;overflow-wrap:anywhere}.hero p{font-size:20px;color:#d5dfd0;margin:8px 0 16px}.hero .primary{background:#efdfb9;color:#203d2f;min-height:64px;width:100%;max-width:400px;font-size:24px;padding:12px;font-weight:750}.hero .player-help{color:#e0e6da;font-size:18px;line-height:1.4;margin:12px auto 0;max-width:400px}.hero button:focus-visible{outline-color:#fff3c9}button:disabled{opacity:.55;cursor:wait}
+.quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 22px}.quick button{min-height:72px;padding:10px;gap:2px;border-radius:16px;background:var(--panel)}.quick button:first-child{grid-column:1/-1;display:flex;justify-content:center;gap:10px;min-height:58px;border-color:#a69d7a}.quick-mark{font-size:26px}.quick small{font-size:20px;color:var(--text)}
+.catalog{padding:0}.section-title{flex-wrap:wrap;gap:10px;margin-bottom:12px}.section-title h2{font-size:26px;letter-spacing:-.6px}.section-title span{font-size:18px}.text-button{font-size:19px;padding:8px 12px;min-height:50px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text)}.section-hint{font-size:20px;color:var(--muted);margin:0 0 14px}
+.station-list{display:grid;gap:12px}.station{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:16px;min-height:0;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.station.active{border-color:#a49b78;box-shadow:inset 3px 0 #aa9562}.station>.station-logo{display:none}.station-name{grid-column:1/-1;min-height:0;gap:5px}.station-name strong{font-size:24px;line-height:1.25;white-space:normal;overflow-wrap:anywhere}.station-name small{font-size:18px;line-height:1.4;white-space:normal;overflow-wrap:anywhere}.station>.fav,.station>.station-play{width:100%;min-width:0;min-height:56px;height:auto;margin:0;padding:10px 6px;font-size:20px;border-radius:13px;white-space:nowrap;display:flex;justify-content:center;align-items:center}.station>.fav{grid-column:1;background:var(--raised);border:1px solid var(--line);color:var(--text)}.station>.station-play{grid-column:2;background:var(--accent);color:var(--on);border:0;font-weight:700}
+.search{border-radius:14px;margin:12px 0}.search input{font-size:20px;min-height:56px}.search svg{flex-shrink:0}#filters{display:flex;flex-wrap:wrap;gap:8px;overflow:visible;margin:0 0 14px}#filters button{font-size:20px;min-height:52px;padding:8px 14px}.city-filter{display:grid;gap:6px;margin:0 0 16px;font-size:20px}.city-filter select{font-size:20px;min-height:54px;width:100%;max-width:100%;min-width:0;padding:10px}.more{font-size:20px;min-height:56px;margin-top:14px}#empty{font-size:20px;color:var(--muted);text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0}
+.dock{padding:8px 12px env(safe-area-inset-bottom);box-shadow:0 -4px 16px #162a200d}.player,.bottom-nav{max-width:720px}.player{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;border-radius:16px;padding:10px;background:var(--panel)}.player .station-logo{display:none}.mini-text{min-width:0;gap:4px}.mini-text strong{font-size:20px;line-height:1.25;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.mini-text small{font-size:16px;line-height:1.3;white-space:normal}#miniPlay{width:auto;min-width:0;min-height:56px;height:auto;padding:10px 12px;border-radius:13px;font-size:18px;font-weight:700;white-space:nowrap;background:var(--accent);color:var(--on)}.bottom-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:6px}.bottom-nav button{font-size:18px;min-width:0;min-height:62px;padding:6px 2px;gap:3px;border-radius:12px}.bottom-nav button[aria-current=page]{color:var(--accent);background:var(--raised)}.bottom-nav svg{width:24px;height:24px}
+@media(min-width:600px){.quick{grid-template-columns:repeat(3,minmax(0,1fr))}.quick button:first-child{grid-column:auto;display:grid;gap:2px}.quick button{min-height:82px}.welcome h2{font-size:36px}.hero{padding:18px 24px}.hero h1{font-size:34px}}
+@media(max-width:360px){header,main{padding-inline:12px}.hero{padding:14px}.station{padding:12px;gap:10px}.brand strong{font-size:25px}.header-actions .outline{padding:8px;font-size:18px}.station>.fav,.station>.station-play{font-size:20px}.dock{padding-inline:8px}.player{gap:8px;padding:8px}#miniPlay{padding-inline:9px}}
+@media(max-height:480px) and (orientation:landscape){.dock{position:static;margin-top:16px}main{padding-bottom:0}.bottom-nav button{display:flex;align-items:center;justify-content:center;gap:8px}}
+@media(hover:hover){.quick button:hover,.station:hover{border-color:var(--muted)}.primary:hover,.station-play:hover,#miniPlay:hover{filter:brightness(1.08)}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
-@media(max-width:480px){
- .hero .player-caption{display:none}.dial{width:64px;height:64px;margin:10px auto 12px}.dial-inner{width:52px;height:52px}.dial svg{width:42px;height:42px}.hero .player-help{min-height:22px;margin-top:12px}.hero h1{font-size:26px}
- .station{display:flex;flex-wrap:nowrap;gap:6px;min-height:96px}.station-name{flex:1;min-width:0}.station>.station-logo{width:36px;height:42px;flex-basis:36px;font-size:11px}.station>.fav{min-width:44px;width:44px;flex-shrink:0}.station>.station-play{min-width:46px;width:46px;flex-shrink:0}
-}
-
-/* RadioNorma: large print and explicit actions at every screen size. */
-body{font-size:20px}
-.brand strong{font-size:26px;letter-spacing:-.8px}
-.welcome h2{font-size:36px}
-.welcome>p:last-child,.section-hint{font-size:20px;line-height:1.5}
-.eyebrow,.player-caption{display:none}
-.hero .dial{display:none}
-.hero-top{flex-wrap:wrap;margin-bottom:22px}
-.live-status{font-size:16px;letter-spacing:0}
-.hero-fav{font-size:18px;min-height:54px;padding:0 16px}
-.hero h1{font-size:34px;line-height:1.2}
-.hero p{font-size:20px}
-.hero .primary{font-size:24px;min-height:70px;width:100%;max-width:400px}
-.hero .player-help{font-size:18px;line-height:1.5;min-height:0}
-.quick{grid-template-columns:1fr 1fr;gap:12px}
-.quick button:first-child{grid-column:1 / -1;display:flex;justify-content:center;gap:12px;min-height:64px}
-.quick button{min-height:86px}
-.quick small{font-size:20px}.quick-mark{font-size:28px}
-.section-title{flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.section-title h2{font-size:27px}.text-button{font-size:20px;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
-.station{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px 12px;padding:18px;min-height:0}
-.station>.station-logo{grid-column:1;grid-row:1;width:52px;height:52px;min-width:52px;font-size:15px}
-.station-name{grid-column:2;grid-row:1;min-height:56px}
-.station-name strong{font-size:24px;line-height:1.3}
-.station-name small{font-size:18px;line-height:1.5}
-.station>.fav,.station>.station-play{grid-row:2;width:auto;min-width:0;min-height:60px;height:auto;font-size:20px;border-radius:14px;padding:12px 8px;margin:0}
-.station>.fav{grid-column:1 / -1;justify-self:start;width:46%;border:1px solid var(--line);background:var(--raised)}
-.station>.station-play{grid-column:1 / -1;justify-self:end;width:50%;font-weight:700;display:flex;justify-content:center;align-items:center}
-.search input{font-size:20px;min-height:60px}#filters{flex-wrap:wrap;overflow:visible}#filters button,.city-filter,.city-filter select{font-size:20px}#filters button{min-height:56px}.city-filter{display:grid;gap:8px}.city-filter select{width:100%;max-width:100%;min-height:56px}
-.player{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
-.player .station-logo{display:none}.mini-text{grid-column:1;grid-row:1}.mini-text strong{font-size:20px;white-space:normal;line-height:1.25}.mini-text small{font-size:16px;white-space:normal}
-#miniPlay{grid-column:2;grid-row:1;width:auto;min-width:118px;min-height:60px;height:auto;padding:12px;border-radius:14px;font-size:18px;font-weight:700;white-space:nowrap}
-#sleep{grid-column:1 / -1;grid-row:2;flex-direction:row;justify-content:center;gap:8px;min-height:48px;border-top:1px solid var(--line);padding-top:6px}#sleep span{font-size:18px}
-.bottom-nav button{font-size:18px;min-width:0;padding:8px 12px;min-height:68px;flex:1}.bottom-nav svg{width:26px;height:26px}
-.catalog{padding-bottom:calc(290px + env(safe-area-inset-bottom))}
-.outline,#timerOptions button,dialog p{font-size:20px;min-height:56px}dialog h2{font-size:28px}
-@media(max-width:480px){
- header,main{padding-inline:16px}header{height:auto;min-height:86px;flex-wrap:wrap;padding-block:14px;gap:10px}.brand strong{font-size:25px}.brand img{display:none}.header-actions .outline{font-size:18px;min-height:52px}.header-actions .icon{min-width:48px}
- .welcome h2{font-size:32px}.welcome>p:last-child{font-size:20px}.hero{padding:18px 16px}.hero h1{font-size:32px}.hero p{font-size:20px}.hero .player-help{font-size:18px}.hero-top{gap:12px}.live-status{font-size:16px}.hero-fav{font-size:18px}
- .section-title h2{font-size:26px}.section-hint{font-size:20px}.text-button{font-size:19px}.quick small{font-size:20px}.station{padding:16px;gap:12px}.station-name strong{font-size:23px}.station-name small{font-size:18px}.station>.station-logo{font-size:14px}
- .dock{padding-inline:8px}.player{padding:10px}.mini-text strong{font-size:19px}.mini-text small{font-size:16px}.bottom-nav button{font-size:17px;padding-inline:4px}.bottom-nav{gap:4px}
-}
