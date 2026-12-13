@@ -1,4 +1,4 @@
-const CACHE='mi-radio-jujuy-v3';
+const CACHE='mi-radio-jujuy-v4';
 const SHELL=['./','index.html','css/style.css','css/refinement.css','js/app.js','data/radios.json','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mi-radio-jujuy-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
