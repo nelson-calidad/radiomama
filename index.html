@@ -1,6 +1,177 @@
-<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f3ec"><meta name="apple-mobile-web-app-title" content="RadioNorma"><meta name="description" content="Radios AM y FM de Jujuy."><title>RadioNorma</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="css/style.css?v=8"><link rel="stylesheet" href="css/refinement.css?v=8"><script defer src="js/app.js?v=8"></script></head><body class="light">
-<header><a class="brand" href="./" aria-label="RadioNorma"><img src="icons/icon-192.png" alt="" width="40" height="40"><strong>RadioNorma</strong></a><div class="header-actions"><button id="install" class="outline" hidden>Instalar</button><button id="theme" class="icon" aria-label="Cambiar tema" title="Cambiar tema">☀</button></div></header>
-<main><section id="home" class="home"><div class="hero" aria-label="Reproductor"><div class="hero-top"><span class="live-status" id="status" role="status" hidden></span><button class="icon hero-fav" id="heroFav" aria-label="Agregar a favoritas">♡</button></div><p class="player-caption">AHORA EN TU RADIO</p><div class="dial" aria-hidden="true"><div class="dial-inner"><svg viewBox="0 0 100 100"><path d="M18 50h5m9-15v30m12-42v54m12-47v40m12-31v22m10-15v8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></div></div><h1 id="currentName">LW8 Radio Jujuy</h1><p id="currentFreq">AM 630</p><button id="heroPlay" class="primary">▶ Escuchar radio</button><p id="playerHelp" class="player-help" aria-live="polite" hidden></p></div></section>
-<section class="catalog"><div class="section-title"><h2 id="sectionHeading">Otras radios</h2><button id="browse" class="text-button">Ver todas →</button><span id="count" hidden></span></div><div id="catalogControls" hidden><label class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Buscar radio o localidad" aria-label="Buscar radio o localidad"></label><div class="filter-bar"><nav id="filters" aria-label="Filtrar emisoras"><button data-filter="all" aria-pressed="true">Todas</button><button data-filter="AM" aria-pressed="false">AM</button><button data-filter="FM" aria-pressed="false">FM</button><button data-filter="fav" aria-pressed="false">Favoritas</button></nav><label class="city-filter"><span class="sr-only">Localidad</span><select id="city" aria-label="Filtrar por localidad"><option value="">Localidad: todas</option></select></label></div></div><div id="list" class="station-list" aria-live="polite"></div><p id="empty" hidden>No hay radios en esta selección.</p><button id="emptyBrowse" class="outline more" hidden>Buscar radios para guardar</button><button id="more" class="outline more" hidden>Ver más</button></section></main>
-<footer class="dock"><div class="player" hidden><div id="miniLogo" class="station-logo">LW8</div><div class="mini-text"><strong id="miniName">LW8 Radio Jujuy</strong><small id="miniStatus" hidden></small></div><button id="miniPlay" class="play-circle" aria-label="Escuchar">▶ Escuchar</button><button id="prev" class="icon skip" aria-label="Radio anterior" hidden>‹</button><button id="next" class="icon skip" aria-label="Radio siguiente" hidden>›</button></div><nav class="bottom-nav" aria-label="Navegación principal"><button data-go="home" aria-current="page"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg>Inicio</button><button data-go="all"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.7 5.7 0 0 0 0 8m8-8a5.7 5.7 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>Radios</button><button data-go="fav"><svg viewBox="0 0 24 24"><path d="M20.8 8.5c0 4.2-8.8 9.8-8.8 9.8S3.2 12.7 3.2 8.5C3.2 3 9.5 2.8 12 7c2.5-4.2 8.8-4 8.8 1.5z"/></svg>Favoritas</button></nav></footer>
-<audio id="audio" preload="none"></audio></body></html>
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0c0e0e">
+  <meta name="apple-mobile-web-app-title" content="RadioNorma">
+  <meta name="description" content="Radios AM y FM de Jujuy.">
+  <title>RadioNorma</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css?v=9">
+  <link rel="stylesheet" href="css/refinement.css?v=9">
+  <script defer src="js/app.js?v=9"></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="./" aria-label="RadioNorma">
+      <img src="icons/icon-192.png" alt="" width="34" height="34">
+      <div class="brand-text">
+        <strong>RadioNorma</strong>
+        <small id="stationTotal">Jujuy</small>
+      </div>
+    </a>
+    <div class="header-actions">
+      <button id="install" class="pill-btn" hidden>Instalar</button>
+      <button id="theme" class="circle-btn" aria-label="Cambiar tema" title="Cambiar tema">☀</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="catalog" class="catalog">
+      <div class="section-head">
+        <h1 id="sectionHeading">Destacadas</h1>
+        <span id="count" class="count-pill" hidden></span>
+        <button id="browse" class="link-btn">Ver todas →</button>
+      </div>
+
+      <div id="catalogControls" hidden>
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="search" type="search" placeholder="Buscar radio o localidad..." aria-label="Buscar radio o localidad">
+        </label>
+        <div class="filter-bar">
+          <nav id="filters" aria-label="Filtrar emisoras">
+            <button data-filter="all" aria-pressed="true">Todas</button>
+            <button data-filter="AM" aria-pressed="false">AM</button>
+            <button data-filter="FM" aria-pressed="false">FM</button>
+          </nav>
+          <label class="city-filter">
+            <span class="sr-only">Localidad</span>
+            <select id="city" aria-label="Filtrar por localidad">
+              <option value="">Localidad: todas</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="list" class="station-grid" aria-live="polite"></div>
+      <p id="empty" class="empty-box" hidden>No hay radios en esta selección.</p>
+      <button id="emptyBrowse" class="pill-btn wide-btn" hidden>Explorar radios</button>
+      <button id="more" class="pill-btn wide-btn" hidden>Ver más radios</button>
+    </section>
+  </main>
+
+  <!-- Full-screen Now Playing view -->
+  <section id="nowPlaying" class="now-playing" aria-label="Reproductor" hidden>
+    <div class="np-top">
+      <button id="npClose" class="circle-btn" aria-label="Volver">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+      </button>
+      <span class="np-brand">RadioNorma</span>
+      <button id="npShare" class="circle-btn" aria-label="Compartir radio" title="Compartir">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></svg>
+      </button>
+    </div>
+
+    <div class="np-body">
+      <div id="npArtwork" class="np-artwork"></div>
+      <h2 id="currentName">LW8 Radio Jujuy</h2>
+      <p id="currentMeta" class="np-meta">San Salvador de Jujuy</p>
+      <div id="npTags" class="np-tags"></div>
+      <p id="status" class="np-status" role="status" hidden></p>
+      <p id="playerHelp" class="np-help" aria-live="polite" hidden></p>
+
+      <div class="np-controls">
+        <button id="npPrev" class="np-skip" aria-label="Radio anterior">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+        </button>
+        <button id="heroPlay" class="np-play" aria-label="Escuchar radio">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <button id="npNext" class="np-skip" aria-label="Radio siguiente">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+        </button>
+      </div>
+
+      <div id="volWrap" class="np-volume" hidden>
+        <input id="volRange" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volumen">
+      </div>
+
+      <div class="np-actions">
+        <button id="npVol" class="np-action" aria-label="Volumen" title="Volumen">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+        </button>
+        <button id="npShazam" class="np-action" aria-label="Identificar canción" title="¿Qué suena?">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </button>
+        <button id="npTimer" class="np-action" aria-label="Temporizador" title="Apagado automático">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9 2h6"/></svg>
+        </button>
+        <button id="heroFav" class="np-action" aria-label="Agregar a favoritas" title="Favorita">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.5c0 4.2-8.8 9.8-8.8 9.8S3.2 12.7 3.2 8.5C3.2 3 9.5 2.8 12 7c2.5-4.2 8.8-4 8.8 1.5z"/></svg>
+        </button>
+      </div>
+      <p id="timerBadge" class="np-timer-badge" hidden></p>
+    </div>
+  </section>
+
+  <!-- Song identification sheet (Shazam / Google / YouTube) -->
+  <dialog id="shazamDialog" class="sheet">
+    <h3>¿Qué canción suena?</h3>
+    <p class="sheet-note">Abrí un identificador en tu dispositivo mientras suena la radio para reconocer el tema al instante:</p>
+    <div class="sheet-actions">
+      <a id="openShazam" class="sheet-btn primary-btn" href="https://www.shazam.com/" target="_blank" rel="noopener noreferrer">Abrir Shazam</a>
+      <a id="openGoogleSong" class="sheet-btn" href="https://www.google.com/search?q=identificar+canci%C3%B3n" target="_blank" rel="noopener noreferrer">Buscar con Google</a>
+      <a id="openYtRadio" class="sheet-btn" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Buscar radio en YouTube</a>
+    </div>
+    <button id="closeShazam" class="sheet-close">Cerrar</button>
+  </dialog>
+
+  <!-- Sleep timer sheet -->
+  <dialog id="timerDialog" class="sheet">
+    <h3>Apagado automático</h3>
+    <div class="sheet-actions" id="timerOptions">
+      <button class="sheet-btn" data-min="15">En 15 minutos</button>
+      <button class="sheet-btn" data-min="30">En 30 minutos</button>
+      <button class="sheet-btn" data-min="60">En 1 hora</button>
+      <button class="sheet-btn" data-min="0">Desactivar</button>
+    </div>
+    <button id="closeTimer" class="sheet-close">Cerrar</button>
+  </dialog>
+
+  <!-- Floating compact dock -->
+  <footer class="dock">
+    <div id="miniPlayer" class="player" hidden>
+      <button id="miniOpen" class="mini-open" aria-label="Abrir reproductor">
+        <div id="miniLogo" class="mini-art"></div>
+        <div class="mini-text">
+          <strong id="miniName">LW8 Radio Jujuy</strong>
+          <small id="miniStatus">En vivo</small>
+        </div>
+      </button>
+      <button id="miniFav" class="mini-icon" aria-label="Favorita">♡</button>
+      <button id="miniPlay" class="mini-play" aria-label="Detener">⏸</button>
+      <button id="next" class="mini-icon" aria-label="Siguiente radio">⏭</button>
+    </div>
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <button data-go="home" aria-current="page">
+        <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg>
+        <span>Inicio</span>
+      </button>
+      <button data-go="all">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.7 5.7 0 0 0 0 8m8-8a5.7 5.7 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg>
+        <span>Radios</span>
+      </button>
+      <button data-go="fav">
+        <svg viewBox="0 0 24 24"><path d="M20.8 8.5c0 4.2-8.8 9.8-8.8 9.8S3.2 12.7 3.2 8.5C3.2 3 9.5 2.8 12 7c2.5-4.2 8.8-4 8.8 1.5z"/></svg>
+        <span>Favoritas</span>
+      </button>
+    </nav>
+  </footer>
+
+  <audio id="audio" preload="none"></audio>
+</body>
+</html>
